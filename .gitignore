@@ -1,0 +1,25 @@
+# Python virtual environment
+venv/
+env/
+.env
+
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Microsoft Office temp files
+~$*
+*.tmp
+*.temp
